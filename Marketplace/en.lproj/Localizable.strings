@@ -1,0 +1,11 @@
+/* 
+  Localizable.strings
+  Marketplace
+
+  Created by ziggzhang on 2/24/26.
+  
+*/
+"title_home" = "Listings";
+"title_fav" = "Watchlist";
+"title_my"= "My Trade Me";
+
